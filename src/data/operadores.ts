@@ -359,7 +359,7 @@ export const OPERADORES_ESCALA: Operador[] = [
   {
     nome: "TALLYTA SOUZA BATISTA",
     pausas: [
-      { tipo: "Pausa 1", horario: "15:15", horarioFim: "15:25" },
+      { tipo: "Pausa 1", horario: "14:15", horarioFim: "14:25" },
       { tipo: "Lanche", horario: "16:50", horarioFim: "17:10" },
       { tipo: "Pausa 2", horario: "18:15", horarioFim: "18:25" },
     ],
